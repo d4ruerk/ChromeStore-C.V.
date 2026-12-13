@@ -1,8 +1,8 @@
 # Privacy Policy & Legal Compliance / Informativa sulla Privacy
 
 **Extension / Estensione**: C.V.  
-**Developer / Sviluppatore**: d4ruerk1  
-**Repository**: https://github.com/d4ruerk1/ChromeStore-C.V  
+**Developer / Sviluppatore**: d4ruerk  
+**Repository**: https://github.com/d4ruerk/ChromeStore-C.V  
 **Last updated / Ultimo aggiornamento**: 2026-11-01  
 
 ---

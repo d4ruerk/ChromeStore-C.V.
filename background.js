@@ -2,7 +2,7 @@
 /**
  * C.V. - Background Service Worker
  * Per-tab volume via tabCapture + offscreen Web Audio & High-Speed Speech Clarity
- * Version: 1.3.1
+ * Version: 1.3.2
  */
 
 // Cross-browser API shim
@@ -165,7 +165,7 @@ async function evaluateRelease(release) {
   if (latestTag && isNewerVersion(latestTag, currentVer)) {
     await api.storage.local.set({
       updateAvailable: latestTag,
-      updateUrl: release.html_url || 'https://github.com/d4ruerk1/ChromeStore-C.V/releases/latest'
+      updateUrl: release.html_url || 'https://github.com/d4ruerk/ChromeStore-C.V/releases/latest'
     });
   } else {
     await api.storage.local.remove(['updateAvailable', 'updateUrl']);
@@ -192,13 +192,13 @@ async function checkGithubUpdate(force = false) {
 
     await api.storage.local.set({ lastUpdateCheck: now });
 
-    const res = await fetch('https://api.github.com/repos/d4ruerk1/ChromeStore-C.V/releases/latest', {
+    const res = await fetch('https://api.github.com/repos/d4ruerk/ChromeStore-C.V/releases/latest', {
       headers: { 'Accept': 'application/vnd.github.v3+json' }
     });
 
     if (!res.ok) {
       if (res.status === 404) {
-        const listRes = await fetch('https://api.github.com/repos/d4ruerk1/ChromeStore-C.V/releases', {
+        const listRes = await fetch('https://api.github.com/repos/d4ruerk/ChromeStore-C.V/releases', {
           headers: { 'Accept': 'application/vnd.github.v3+json' }
         });
         if (listRes.ok) {

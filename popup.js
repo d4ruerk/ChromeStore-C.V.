@@ -2,7 +2,7 @@
 /**
  * C.V. - Popup Script
  * Audio Boost, Speed Control & Settings Controller
- * Version: 1.3.1
+ * Version: 1.3.2
  */
 
 // Cross-browser API shim
@@ -498,7 +498,7 @@ function setView(isSettings) {
 settingsBtn.addEventListener('click', () => setView(true));
 homeBtn.addEventListener('click', () => setView(false));
 
-const openDonate = () => api.tabs.create({ url: 'https://ko-fi.com/d4ruerk1' });
+const openDonate = () => api.tabs.create({ url: 'https://ko-fi.com/d4ruerk' });
 coffeeBtn.addEventListener('click', openDonate);
 
 /* ---------- Settings panel controls ---------- */
@@ -589,7 +589,7 @@ if (updateDownloadBtn) {
     e.preventDefault();
     e.stopPropagation();
     const data = await api.storage.local.get(['updateUrl']).catch(() => ({}));
-    const url = data.updateUrl || 'https://github.com/d4ruerk1/ChromeStore-C.V/releases';
+    const url = data.updateUrl || 'https://github.com/d4ruerk/ChromeStore-C.V/releases';
     api.tabs.create({ url });
   });
 }

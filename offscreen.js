@@ -2,7 +2,7 @@
 /**
  * C.V. - Offscreen Document
  * Audio Processing, Anti-Distortion Boost Engine & High-Speed Speech Clarity DSP
- * Version: 1.3.1
+ * Version: 1.3.2
  */
 const api = (typeof browser !== 'undefined' && browser.runtime) ? browser : chrome;
 

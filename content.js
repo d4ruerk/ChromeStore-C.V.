@@ -1,7 +1,7 @@
 /**
  * C.V. - Content Script
  * Automatic & Manual Picture-in-Picture Engine
- * Version: 1.3.1
+ * Version: 1.3.2
  */
 (() => {
   'use strict';

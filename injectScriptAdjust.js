@@ -1,6 +1,6 @@
 /**
  * injectScriptAdjust.js - Browser Extension Injection & Speed Control Script
- * Version: 1.3.1
+ * Version: 1.3.2
  * 
  * 1. Scope correction: safeDispatch targeting window.dispatchEvent with fallback to globalThis / self.
  * 2. Total bypass of media/streaming chunks in XMLHttpRequest and Fetch to prevent ERR_QUIC_PROTOCOL_ERROR.
